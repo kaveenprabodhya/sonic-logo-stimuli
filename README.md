@@ -1,48 +1,18 @@
-# Affective Sonic Agents for Emotion Alignment
+# Sonic logo alignment · H1 confirmation
 
-## **Listening Interface for Synthetic Sonic Logo Evaluation**
+H1: Optimisation of synthetic sonic logos will improve their emotional alignment with brand-intended valence–arousal targets.
 
-### Developed as part of an MSc Applied Artificial Intelligence dissertation at WMG, University of Warwick.
+This page presents the final H1 test: 48 sealed briefs, each generated in a bank run and two repeat runs, with a starting
+sound, an optimised logo and an equal-budget random-search logo per run (432 WAV files, every melody unique within a run).
 
-## About
+Result: H1 is supported. Judge distance to the target fell from 0.502 (starting sounds) to
+0.353 (optimised logos); mixed model b = -0.149, p = 1.1e-08;
+99 of 144 runs moved closer. Optimised and random search did not differ clearly
+(+0.041, p = 0.083); that comparison is not part of H1.
 
-This repository hosts the listening interface for a study investigating whether a multi-agent framework can measure alignment between a brand's intended emotional position and the emotional position associated with synthetic sonic logos.
+The page lets you play every sound, switch run and quadrant, compare four emotion readers, see what each search tried, and
+listen blind. `audio/h1-confirmation/` holds unmodified copies of the WAVs, listed with hashes in `results/audio_sha256.json`;
+`results/` holds the conclusion and each run's evaluation.
 
-The system generates short sonic logos toward target **valence–arousal (VA)** coordinates and iteratively optimises them using an affective estimator.
-
-The listening set contains:
-
-* **16 brand briefs**
-* **3 independent generation runs per brief**
-* **48 matched non-optimised/optimised pairs**
-* **96 audio stimuli**
-
-For each brief, the web interface groups the three independent runs together. Each run allows the listener to compare the **first candidate** with the **best candidate** produced by the optimisation process.
-
-The interface also visualises the intended VA target, estimator predictions, distance changes, and the synthesiser parameters modified during optimisation.
-
-## Repository structure
-
-```text
-.
-├── index.html
-├── README.md
-├── .nojekyll
-└── audio/
-    ├── B01_run0_nonopt.mp3
-    ├── B01_run0_opt.mp3
-    ├── ...
-    └── B16_run2_opt.mp3
-```
-
-`index.html` contains the interactive listening interface, while `audio/` contains the 96 MP3 stimuli used by the page.
-
-## Research context
-
-The broader research framework contains a brand-intent agent, a generative optimisation loop, independent affective estimators, and a synthetic audience represented through OCEAN personality profiles.
-
-The listening page is provided as a transparent research artefact so that the generated sonic-logo pairs and their optimisation behaviour can be inspected directly.
-
-## Note
-
-The audio examples and estimator outputs shown here form part of a computational experiment. They should not be interpreted as human validation of the emotional meaning of the stimuli.
+Research artefact for the MSc Applied Artificial Intelligence dissertation at WMG, University of Warwick. These are model-based
+evaluations, not human perceptual validation.

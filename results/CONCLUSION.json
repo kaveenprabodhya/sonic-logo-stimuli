@@ -1,0 +1,206 @@
+{
+ "brief_runs": 144,
+ "brief_runs_by_set": {
+  "confirm": 48,
+  "confirm_r1": 48,
+  "confirm_r2": 48
+ },
+ "briefs": 48,
+ "by_quadrant": {
+  "HV_HA": {
+   "beam": 0.26725114167640057,
+   "non_optimised": 0.6769246878566421,
+   "random": 0.365194946677353
+  },
+  "HV_LA": {
+   "beam": 0.339891213310807,
+   "non_optimised": 0.4522472803907795,
+   "random": 0.38545449398149373
+  },
+  "LV_HA": {
+   "beam": 0.44289675900079645,
+   "non_optimised": 0.458896824245536,
+   "random": 0.4044649485860569
+  },
+  "LV_LA": {
+   "beam": 0.3631773281239869,
+   "non_optimised": 0.4209567191690308,
+   "random": 0.4224870100417537
+  }
+ },
+ "conclusion": "inconclusive",
+ "consistency": {
+  "briefs": 48,
+  "by_quadrant": {
+   "HV_HA": {
+    "beam": 0.09734471505449523,
+    "random": 0.17523039325890674
+   },
+   "HV_LA": {
+    "beam": 0.10396656830531002,
+    "random": 0.11316930865503498
+   },
+   "LV_HA": {
+    "beam": 0.1534416186149624,
+    "random": 0.18470539138580713
+   },
+   "LV_LA": {
+    "beam": 0.11689597677475878,
+    "random": 0.11690817726615564
+   }
+  },
+  "mean_sd": {
+   "beam": 0.11791221968738158,
+   "random": 0.14750331764147614
+  },
+  "paired_t_p": 0.04325780740722855,
+  "random_minus_guided_sd": 0.029591097954094536
+ },
+ "distance": {
+  "beam": 0.35330411052799776,
+  "non_optimised": 0.502256377915497,
+  "random": 0.39440034982166433
+ },
+ "guided_vs_random": {
+  "bootstrap_95_ci": [
+   -0.0019415143155411835,
+   0.08561332032124203
+  ],
+  "improved": 26,
+  "mean_reduction": 0.04109623929366663,
+  "n_briefs": 48,
+  "paired_t_p": 0.0833436122996474,
+  "sign_flip_p": 0.08314916850831491,
+  "sign_test_p": 0.6654658120766188,
+  "tied": 0,
+  "tost_lower_p": 0.351607245926164,
+  "tost_p": 0.351607245926164,
+  "tost_upper_p": 0.00014235758743896904,
+  "worsened": 22
+ },
+ "h1": {
+  "distance": {
+   "non_optimised": 0.5022563779154972,
+   "optimised": 0.3533041105279977
+  },
+  "evaluator": "H1 judge (plus_25 rescaled), the confirmation's frozen measure; the dissertation names Estimator B2",
+  "hypothesis": "Optimisation of synthetic sonic logos will improve their emotional alignment with brand-intended valence-arousal targets.",
+  "in_quadrant": {
+   "non_optimised": 48,
+   "optimised": 86
+  },
+  "mixed_model": {
+   "b": -0.1489522673874999,
+   "ci": [
+    -0.20007823820428236,
+    -0.09782629657071742
+   ],
+   "p": 1.1282324319132736e-08
+  },
+  "paired_t": {
+   "ci": [
+    -0.20051509074528404,
+    -0.09738944402971464
+   ],
+   "df": 143,
+   "p": 6.292170914316355e-08,
+   "t": -5.710175774588077
+  },
+  "pairs": 144,
+  "sign_test": {
+   "improved": 99,
+   "p": 7.952538678129076e-06,
+   "ties": 0,
+   "worsened": 45
+  },
+  "source": "dissertation, H1 and section 3.7.1",
+  "verdict": "supported",
+  "wilcoxon": {
+   "V": 2816.0,
+   "p": 1.6323745448610177e-06
+  }
+ },
+ "h1_judge_rule": {
+  "contrasts": {
+   "non_optimised_minus_beam": {
+    "bootstrap_95_ci": [
+     0.09819773680629143,
+     0.1987870354257157
+    ],
+    "holm_secondary_p": 0.00014644294700714457,
+    "improved": 34,
+    "mean_reduction": 0.14895226738749937,
+    "n_briefs": 48,
+    "paired_t_p": 7.322147350357228e-05,
+    "sign_flip_p": 6.999930000699993e-05,
+    "sign_test_p": 0.00551520148550111,
+    "tied": 0,
+    "worsened": 14
+   },
+   "non_optimised_minus_random": {
+    "bootstrap_95_ci": [
+     0.0572458479286265,
+     0.15814817169414816
+    ],
+    "holm_secondary_p": 0.001305376894280412,
+    "improved": 33,
+    "mean_reduction": 0.10785602809383271,
+    "n_briefs": 48,
+    "paired_t_p": 0.001305376894280412,
+    "sign_flip_p": 0.0012699873001269988,
+    "sign_test_p": 0.01328328156224501,
+    "tied": 0,
+    "worsened": 15
+   },
+   "random_minus_beam": {
+    "bootstrap_95_ci": [
+     -0.0019415143155411846,
+     0.085613320321242
+    ],
+    "improved": 26,
+    "mean_reduction": 0.04109623929366663,
+    "n_briefs": 48,
+    "paired_t_p": 0.0833436122996474,
+    "sign_flip_p": 0.08314916850831491,
+    "sign_test_p": 0.6654658120766188,
+    "tied": 0,
+    "worsened": 22
+   }
+  },
+  "note": "a later project rule (random minus guided primary), not the dissertation's H1",
+  "verdict": "partly supported"
+ },
+ "margin": 0.05,
+ "system": {
+  "start_minus_guided": {
+   "bootstrap_95_ci": [
+    0.09819773680629143,
+    0.1987870354257157
+   ],
+   "holm_p": 0.00014644294700714457,
+   "improved": 34,
+   "mean_reduction": 0.14895226738749937,
+   "n_briefs": 48,
+   "paired_t_p": 7.322147350357228e-05,
+   "sign_flip_p": 6.999930000699993e-05,
+   "sign_test_p": 0.00551520148550111,
+   "tied": 0,
+   "worsened": 14
+  },
+  "start_minus_random": {
+   "bootstrap_95_ci": [
+    0.0572458479286265,
+    0.15814817169414816
+   ],
+   "holm_p": 0.001305376894280412,
+   "improved": 33,
+   "mean_reduction": 0.10785602809383271,
+   "n_briefs": 48,
+   "paired_t_p": 0.001305376894280412,
+   "sign_flip_p": 0.0012699873001269988,
+   "sign_test_p": 0.01328328156224501,
+   "tied": 0,
+   "worsened": 15
+  }
+ }
+}
